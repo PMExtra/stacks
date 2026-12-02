@@ -1,7 +1,7 @@
 services:
   acme.sh:
     container_name: acme.sh
-    image: neilpang/acme.sh:${TAG:-latest}
+    image: ghcr.io/acmesh-official/acme.sh:${TAG:-latest}
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
       - data:/acme.sh
